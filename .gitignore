@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+/build/
+*.iml
+
+# Android SDK local config
+local.properties
+
+# Kotlin daemon
+.kotlin/
+
+# IDE - Android Studio/IntelliJ
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Keystore
+*.jks
+*.keystore
+keystore.properties
